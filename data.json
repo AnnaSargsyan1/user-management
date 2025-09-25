@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": "x1cr",
+      "name": "Alice",
+      "surname": "Johnson",
+      "salary": 5200
+    },
+    {
+      "id": "454f",
+      "name": "Diana",
+      "surname": "Brown",
+      "salary": 4500
+    },
+    {
+      "id": "f5ty",
+      "name": "Ethan",
+      "surname": "Jones",
+      "salary": 7000
+    },
+    {
+      "id": "6op9",
+      "name": "Fiona",
+      "surname": "Garcia",
+      "salary": 5300
+    },
+    {
+      "id": "7k3h",
+      "name": "George",
+      "surname": "Martinez",
+      "salary": 4900
+    },
+    {
+      "id": "8u70",
+      "name": "Hannah",
+      "surname": "Davis",
+      "salary": 5600
+    },
+    {
+      "id": "e7ad",
+      "name": "Ivan",
+      "surname": "Miller",
+      "salary": 6400
+    },
+    {
+      "id": "5e16",
+      "name": "Julia",
+      "surname": "Wilson",
+      "salary": 4700
+    },
+    {
+      "id": "4070",
+      "name": "Annie",
+      "surname": "Smith",
+      "salary": "600"
+    },
+    {
+      "id": "5896",
+      "name": "Mary",
+      "surname": "Black",
+      "salary": "4500"
+    },
+    {
+      "id": "80c4",
+      "name": "Charlie",
+      "surname": "Williams",
+      "salary": "5100"
+    }
+  ]
+}
